@@ -1,0 +1,23 @@
+.navbar-nav a {
+    /* background-color: blueviolet; */
+    border: 2px transparent solid;
+}
+
+
+.navbar-nav a:hover {
+    /* background-color: blueviolet; */
+    border-bottom: 2px white solid;
+    border-top: 2px transparent solid;
+    border-left: 2px transparent solid;
+    border-right: 2px transparent solid;
+
+    -webkit-box-shadow: 0px 17px 9px -7px #FFFFFF; 
+    box-shadow: 0px 17px 9px -7px #FFFFFF;
+}
+
+.active{
+    /* border: 2px solid #00ccff; */
+    background-color: #00ccff;
+    border-radius: 20px;
+    color: black !important;
+}
