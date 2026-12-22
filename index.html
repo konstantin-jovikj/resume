@@ -286,7 +286,7 @@
                 </div>
                 <a
                   class="text-link"
-                  href="https://teamcraft.brainster.co/"
+                  href="https://app.tuvnord.mk/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -294,13 +294,29 @@
                   <span>↗</span>
                 </a>
               </div>
-              <div class="project-mark mark-teamcraft">
-                <span>TC</span>
-                <small>TEAMCRAFT</small>
+              <div
+                class="project-mark mark-teamcraft"
+                style="
+                  width: 150px;
+                  height: 112px;
+                  overflow: hidden;
+                  padding: 0;
+                "
+              >
+                <img
+                  src="assets/img/thumb.png"
+                  alt="screenshot"
+                  style="
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    display: block;
+                  "
+                />
               </div>
             </article>
             <article class="project-card project-featured">
-              <div class="project-number">01</div>
+              <div class="project-number">02</div>
               <div class="project-content">
                 <div class="project-type">
                   TEAM PROJECT · BACKEND CONTRIBUTION
@@ -333,7 +349,7 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-number">02</div>
+              <div class="project-number">03</div>
               <div class="project-content">
                 <div class="project-type">FULL-STACK ACADEMY PROJECT</div>
                 <h3>Brainster Library</h3>
@@ -364,7 +380,7 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-number">03</div>
+              <div class="project-number">04</div>
               <div class="project-content">
                 <div class="project-type">FULL-STACK ACADEMY PROJECT</div>
                 <h3>Brainster Labs</h3>
@@ -455,27 +471,62 @@
         </section>
 
         <section class="contact-section" id="contact">
-          <div class="section-wrap contact-wrap">
+          <div
+            class="section-wrap contact-wrap"
+            style="
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              text-align: center;
+            "
+          >
             <div class="section-kicker">05 / CONTACT</div>
-            <div class="contact-grid">
-              <div>
+
+            <div
+              class="contact-grid"
+              style="display: flex; justify-content: center; width: 100%"
+            >
+              <div style="max-width: 650px; width: 100%">
                 <h2>
                   Have a project
                   <br />
                   or opportunity?
                 </h2>
-                <p class="contact-lead">
+
+                <p
+                  class="contact-lead"
+                  style="margin-left: auto; margin-right: auto"
+                >
                   I’m open to discussing development roles, collaboration and
                   interesting projects.
                 </p>
-                <div class="contact-details">
+
+                <div
+                  class="contact-details"
+                  style="
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-wrap: wrap;
+                    gap: 20px;
+                  "
+                >
                   <a href="mailto:jovichmk@gmail.com">
                     jovichmk@gmail.com
                     <span>↗</span>
                   </a>
                   <span>Gostivar, North Macedonia</span>
                 </div>
-                <div class="social-links">
+
+                <div
+                  class="social-links"
+                  style="
+                    display: flex;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 20px;
+                  "
+                >
                   <a
                     href="https://www.linkedin.com/in/konstantin-jovikj/"
                     target="_blank"
@@ -483,6 +534,7 @@
                   >
                     LinkedIn ↗
                   </a>
+
                   <a
                     href="https://github.com/konstantin-jovikj"
                     target="_blank"
@@ -490,6 +542,7 @@
                   >
                     GitHub ↗
                   </a>
+
                   <a
                     href="https://gitlab.com/konstantin-jovikj"
                     target="_blank"
@@ -499,53 +552,6 @@
                   </a>
                 </div>
               </div>
-              <form class="contact-form" id="contact-form">
-                <label for="email">Your email</label>
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  autocomplete="email"
-                  placeholder="name@example.com"
-                  maxlength="254"
-                  required
-                />
-                <label for="message">Message</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="5"
-                  placeholder="Tell me a little about it..."
-                  maxlength="5000"
-                  required
-                ></textarea>
-                <div class="hp-field" aria-hidden="true">
-                  <label for="website">Leave this field empty</label>
-                  <input
-                    id="website"
-                    name="website"
-                    type="text"
-                    tabindex="-1"
-                    autocomplete="off"
-                  />
-                </div>
-                <button
-                  class="button button-primary submit-button"
-                  type="submit"
-                >
-                  <span class="button-label">Send message</span>
-                  <span>↗</span>
-                </button>
-                <p
-                  class="form-status"
-                  id="form-status"
-                  role="status"
-                  aria-live="polite"
-                ></p>
-                <p class="form-privacy">
-                  Your details are used only to respond to your message.
-                </p>
-              </form>
             </div>
           </div>
         </section>
